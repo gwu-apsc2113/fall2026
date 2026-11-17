@@ -209,6 +209,13 @@ nav_order: 4
   </iframe>
 </div>
 
+# Cheat sheet: Ordinary Power Series or Frobenius Series?
+<div class="pdf-container" style="position: relative; width: 100%; text-align: center;">
+  <img src="{{ '/docs/Notes/series_solutions_flowchart.png' | relative_url }}"
+       alt="Cheat sheet: Ordinary Power Series or Frobenius Series?"
+       style="max-width: 100%; height: auto; display: block; margin: 0 auto;" />
+</div>
+
 # The Laplace Transform
 ## Introduction
 ## The Laplace Transform workbook
