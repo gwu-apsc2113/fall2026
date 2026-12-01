@@ -46,8 +46,8 @@ The course schedule posted below is subject to change during the semester.
 |  | Nov 26, 2026 |  |  |  |  |
 | Nov 30th - Dec 6th | Dec 1, 2026 |  | Matrix operations on linear systems of ODEs | HW4 due | Linear systems of Differential Equations  |
 |  | Dec 3, 2026 | LQ9 | Martices and linear systems; The Eigenvalue method for homogenous systems; Martrix exponentials and linear systems |  |  |
-| Dec 7th - Dec 13th | Dec 8, 2026 |  | Exam-2: Cumulative of all topics covered including Power Series, Laplace Transform, and First and Second Order System of Equations <!-- Nonhomogeneoous linear systems --> | HW5 due |  |
+| Dec 7th - Dec 13th | Dec 8, 2026 |  |  <!-- Nonhomogeneoous linear systems --> | HW5 due |  |
 |  |  |  |  |  |  |
 | Dec 11th - Dec 17th | Dec 15, 2026 |  |  |  |  |
-|  | Dec 17, 2026 | Make-up Exam |  |  |  |
+|  | Dec 17, 2026 | Exam-2: Cumulative of all topics covered including Power Series, Laplace Transform, and First and Second Order System of Equations; No Make-up Exam |  |  |  |
 
