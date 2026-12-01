@@ -39,15 +39,15 @@ The course schedule posted below is subject to change during the semester.
 | Nov 2nd - Nov 8th | Nov 3, 2026 | LQ7 | Where do power series work? Classifying points for series solutions | HW3 due | |
 |  | Nov 5, 2026 |  | The special Legendre’s Equation and its power series solution |  | [Power Series: Notes-set3](/fall2026/docs/Notes/)  |
 | Nov 9th - Nov 15th | Nov 10, 2026 |  | When to use Ordinary Power series and The Forbenius Method (Comparion of the Legendre’s and the Bessel’s Equation) |  |  |
-|  | Nov 12, 2026 | RQ4 due | The Frobenius Method and examples (The Bessel’s equation of order zero) | HW4 TBA | [Power Series: Notes-set4](/fall2026/docs/Notes/) |
-| Nov 16th - Nov 22nd | Nov 17, 2026 | RQ5 due | The method of elimination |  |  |
-|  | Nov 19, 2026 | LQ8 | Martices and linear systems; The Eigenvalue method for homogenous systems |  |  |
+|  | Nov 12, 2026 | RQ4 due | Discussion on Indicial Equations in Frobenius Series solution |  | [Power Series: Notes-set4](/fall2026/docs/Notes/) |
+| Nov 16th - Nov 22nd | Nov 17, 2026 | RQ5 | The Frobenius Method and examples (The Bessel’s equation of order zero) |  |  |
+|  | Nov 19, 2026 | LQ8 | The Frobenius Method continued |  |  |
 | Nov 23rd - Nov 29th | Nov 24, 2026 | Thanksgiving Break |  |  |  |
 |  | Nov 26, 2026 |  |  |  |  |
-| Nov 30th - Dec 6th | Dec 1, 2026 | LQ9 | Second order systems and mechanical applications |  | Linear systems of Differential Equations (continued) |
-|  | Dec 3, 2026 |  | Multiple Eigenvalues solutions; Martrix exponentials and linear systems |  |  |
-| Dec 7th - Dec 13th | Dec 8, 2026 | RQ5 | Nonhomogeneoous linear systems | HW5 due |  |
+| Nov 30th - Dec 6th | Dec 1, 2026 |  | Matrix operations on linear systems of ODEs | HW4 due | Linear systems of Differential Equations  |
+|  | Dec 3, 2026 | LQ9 | Martices and linear systems; The Eigenvalue method for homogenous systems; Martrix exponentials and linear systems |  |  |
+| Dec 7th - Dec 13th | Dec 8, 2026 |  | Exam-2: Cumulative of all topics covered including Power Series, Laplace Transform, and First and Second Order System of Equations <!-- Nonhomogeneoous linear systems --> | HW5 due |  |
 |  |  |  |  |  |  |
-| Dec 11th - Dec 17th | Dec 15, 2026 | Exam-2: Power Series, Laplace Transform, and First and Second Order System of Equations |  |  |  |
+| Dec 11th - Dec 17th | Dec 15, 2026 |  |  |  |  |
 |  | Dec 17, 2026 | Make-up Exam |  |  |  |
 
