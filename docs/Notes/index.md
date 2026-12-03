@@ -318,6 +318,13 @@ nav_order: 4
   </iframe>
 </div>
 
+## LQ6
+<div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
+  <iframe src="{{ '/docs/Notes/APSC_2113___LQ6_Solutions.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
+    This browser does not support PDFs. Please download the PDF to view it: <a href="{{ '/docs/Notes/APSC_2113___LQ6_Solutions' | relative_url }}">Download PDF</a>
+  </iframe>
+</div>
+
 # Solutions: Regular Quizzes [RQs]
 ## RQ1
 <div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
@@ -333,6 +340,20 @@ nav_order: 4
   </iframe>
 </div>
 
+## RQ3
+<div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
+  <iframe src="{{ '/docs/Notes/APSC_2113___RQ3_Solutions.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
+    This browser does not support PDFs. Please download the PDF to view it: <a href="{{ '/docs/Notes/APSC_2113___RQ3_Solutions' | relative_url }}">Download PDF</a>
+  </iframe>
+</div>
+
+## RQ4
+<div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
+  <iframe src="{{ '/docs/Notes/APSC_2113___RQ4_Solutions.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
+    This browser does not support PDFs. Please download the PDF to view it: <a href="{{ '/docs/Notes/APSC_2113___RQ4_Solutions' | relative_url }}">Download PDF</a>
+  </iframe>
+</div>
+
 # Solutions: Homework [HWs]
 ## HW1
 <div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
@@ -345,5 +366,12 @@ nav_order: 4
 <div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
   <iframe src="{{ '/docs/Notes/APSC_2113___HW2_Solutions.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
     This browser does not support PDFs. Please download the PDF to view it: <a href="{{ '/docs/Notes/APSC_2113___HW2_Solutions' | relative_url }}">Download PDF</a>
+  </iframe>
+</div>
+
+## HW3
+<div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
+  <iframe src="{{ '/docs/Notes/APSC_2113___HW3_Solutions.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
+    This browser does not support PDFs. Please download the PDF to view it: <a href="{{ '/docs/Notes/APSC_2113___HW3_Solutions' | relative_url }}">Download PDF</a>
   </iframe>
 </div>
