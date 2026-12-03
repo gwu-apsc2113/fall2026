@@ -232,6 +232,49 @@ nav_order: 4
   </iframe>
 </div>
 
+# The Wrong Way to learn Linear Algebra that you were expected to know in the first place
+## Matrix Operations for those who complained!
+<div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
+  <iframe src="{{ '/docs/Notes/00_matrix_operations_handout.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
+    This browser does not support PDFs. Please download the PDF to view it: <a href="{{ '/docs/Notes/00_matrix_operations_handout.pdf' | relative_url }}">Download PDF</a>
+  </iframe>
+</div>
+
+## The Four Subspaces that you are not interested to learn about!
+<div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
+  <iframe src="{{ '/docs/Notes/01_four_subspaces.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
+    This browser does not support PDFs. Please download the PDF to view it: <a href="{{ '/docs/Notes/docs/Notes/01_four_subspaces.pdf' | relative_url }}">Download PDF</a>
+  </iframe>
+</div>
+
+## Projection Matrices - who cares!
+<div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
+  <iframe src="{{ '/docs/Notes/02_projection_matrices.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
+    This browser does not support PDFs. Please download the PDF to view it: <a href="{{ '/docs/Notes/02_projection_matrices.pdf' | relative_url }}">Download PDF</a>
+  </iframe>
+</div>
+
+## Matrix Inverse - Is not a movie title!
+<div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
+  <iframe src="{{ '/docs/Notes/03_matrix_inverse.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
+    This browser does not support PDFs. Please download the PDF to view it: <a href="{{ '/docs/Notes/03_matrix_inverse.pdf' | relative_url }}">Download PDF</a>
+  </iframe>
+</div>
+
+## Row Reduced Echelon Form - Boring!
+<div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
+  <iframe src="{{ '/docs/Notes/04_rref.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
+    This browser does not support PDFs. Please download the PDF to view it: <a href="{{ '/docs/Notes/04_rref.pdf' | relative_url }}">Download PDF</a>
+  </iframe>
+</div>
+
+## Eigenvalues and Eigenvectors - I signed up for the wrong course!
+<div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
+  <iframe src="{{ 'docs/Notes/05_eigen_odes.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
+    This browser does not support PDFs. Please download the PDF to view it: <a href="{{ 'docs/Notes/05_eigen_odes.pdf' | relative_url }}">Download PDF</a>
+  </iframe>
+</div>
+
 # Solutions: Little Quizzes [LQs]
 ## LQ0
 <div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
