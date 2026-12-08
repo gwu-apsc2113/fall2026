@@ -36,15 +36,15 @@ The course schedule posted below is subject to change during the semester.
 |  | Oct 22, 2026 |  |  |  |  |
 | Oct 26th - Nov 1st | Oct 27, 2026 | LQ6 [Solutions](/fall2026/docs/Notes/) | Legendre's equation; Regular Singular Points; Method of Frobenius: The Exceptional Cases; Bessel's Equation |  | [Power Series: Notes-set2](/fall2026/docs/Notes/) |
 |  | Oct 29, 2026 |  | Introduction to Laplace transform and inverse transform Transformation of Initial value problems; Translation and Partial Fractions |  | Getting started on the Laplace Transform methods <br><br> [The Laplace Transform](/fall2026/docs/Notes/) |
-| Nov 2nd - Nov 8th | Nov 3, 2026 | LQ7 | Where do power series work? Classifying points for series solutions | HW3 [Solutions](/fall2026/docs/Notes/)  | |
+| Nov 2nd - Nov 8th | Nov 3, 2026 | LQ7 was a Free Quiz :) | Where do power series work? Classifying points for series solutions | HW3 [Solutions](/fall2026/docs/Notes/)  | |
 |  | Nov 5, 2026 |  | The special Legendre’s Equation and its power series solution |  | [Power Series: Notes-set3](/fall2026/docs/Notes/)  |
 | Nov 9th - Nov 15th | Nov 10, 2026 |  | When to use Ordinary Power series and The Forbenius Method (Comparion of the Legendre’s and the Bessel’s Equation) |  |  |
 |  | Nov 12, 2026 | RQ4 [Solutions](/fall2026/docs/Notes/)  | Discussion on Indicial Equations in Frobenius Series solution |  | [Power Series: Notes-set4](/fall2026/docs/Notes/) |
 | Nov 16th - Nov 22nd | Nov 17, 2026 | RQ5 | The Frobenius Method and examples (The Bessel’s equation of order zero) |  |  |
-|  | Nov 19, 2026 | LQ8 | The Frobenius Method continued |  |  |
+|  | Nov 19, 2026 | LQ8 [Solutions](/fall2026/docs/Notes/) | The Frobenius Method continued |  |  |
 | Nov 23rd - Nov 29th | Nov 24, 2026 | Thanksgiving Break |  |  |  |
 |  | Nov 26, 2026 |  |  |  |  |
-| Nov 30th - Dec 6th | Dec 1, 2026 |  | Matrix operations on linear systems of ODEs | HW4 due | Linear systems of Differential Equations  <br><br> [Matrix Operations for those who complained!](/fall2026/docs/Notes/) <br><br> [The Four Subspaces that you are not interested to learn about!](/fall2026/docs/Notes/) <br><br> [Projection Matrices - who cares!](/fall2026/docs/Notes/)|
+| Nov 30th - Dec 6th | Dec 1, 2026 |  | Matrix operations on linear systems of ODEs | HW4 [Solutions](/fall2026/docs/Notes/)  | Linear systems of Differential Equations  <br><br> [Matrix Operations for those who complained!](/fall2026/docs/Notes/) <br><br> [The Four Subspaces that you are not interested to learn about!](/fall2026/docs/Notes/) <br><br> [Projection Matrices - who cares!](/fall2026/docs/Notes/)|
 |  | Dec 3, 2026 |  | Martices and linear systems; The Eigenvalue method for homogenous systems; Martrix exponentials and linear systems |  |  [Matrix Inverse - Is not a movie title!](/fall2026/docs/Notes/) |
 | Dec 7th - Dec 13th | Dec 8, 2026 |  |  <!-- Nonhomogeneoous linear systems --> | HW5 due | [Row Reduced Echelon Form - Boring!](/fall2026/docs/Notes/)<br><br> [Eigenvalues and Eigenvectors - I signed up for the wrong course!](/fall2026/docs/Notes/)  |
 |  |  |  |  |  |  |
