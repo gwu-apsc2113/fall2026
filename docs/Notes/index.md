@@ -185,8 +185,14 @@ nav_order: 4
 </div>
 
 # Power Series Notes-set2
-## Where do power series work? Classifying points for series solutions
-## When to use Ordinary Power series and The Forbenius Method (Comparion of the Legendre's and the Bessel's Equation)
+## Examples: Regular Singular and Irregular Singular Points
+<div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
+  <iframe src="{{ '/docs/Notes/Regular_Irregular_SingularPoints.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
+    This browser does not support PDFs. Please download the PDF to view it: <a href="{{ '/docs/Notes/Regular_Irregular_SingularPoints.pdf' | relative_url }}">Download PDF</a>
+  </iframe>
+</div>
+
+## Where do power series work? Classifying points for series solutions; When to use Ordinary Power series and The Forbenius Method (Comparion of the Legendre's and the Bessel's Equation)
 <div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
   <iframe src="{{ '/docs/Notes/PowerSeries_Notes-set2.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
     This browser does not support PDFs. Please download the PDF to view it: <a href="{{ '/docs/Notes/PowerSeries_Notes-set2.pdf' | relative_url }}">Download PDF</a>
@@ -209,6 +215,14 @@ nav_order: 4
   </iframe>
 </div>
 
+# Power Series Notes-set5
+## Two examples of Frobenius Series Solutions
+<div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
+  <iframe src="{{ '/docs/Notes/Frobenius_Series_Two_Examples.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
+    This browser does not support PDFs. Please download the PDF to view it: <a href="{{ '/docs/Notes/Frobenius_Series_Two_Examples.pdf' | relative_url }}">Download PDF</a>
+  </iframe>
+</div>
+
 # Cheat sheet: Ordinary Power Series or Frobenius Series?
 <div class="pdf-container" style="position: relative; width: 100%; text-align: center;">
   <img src="{{ '/docs/Notes/series_solutions_flowchart.png' | relative_url }}"
@@ -218,6 +232,11 @@ nav_order: 4
 
 # The Laplace Transform
 ## Introduction
+<div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
+  <iframe src="{{ '/docs/Notes/Laplace_transform_intro.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
+    This browser does not support PDFs. Please download the PDF to view it: <a href="{{ '/docs/Notes/Laplace_transform_intro.pdf' | relative_url }}">Download PDF</a>
+  </iframe>
+</div>
 ## The Laplace Transform workbook
 <div class="pdf-container" style="position: relative; width: 100%; height: 80vh;">
   <iframe src="{{ '/docs/Notes/APSC_2113_Laplace_Workbook2.pdf' | relative_url }}" width="100%" height="100%" style="border: none;">
